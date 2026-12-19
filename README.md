@@ -3,7 +3,7 @@
 <img src="assets/header.svg" width="828" alt="Vijay Sundar Nagamalla. Open to Forward Deployed Engineer roles. Eight years teaching 50,000+ learners to code; now I build the software I used to teach about." />
 
 <p>
-<a href="https://vijay-sundar-nagamalla.vercel.app/Vijay_Sundar_Nagamalla_Resume.pdf"><img src="assets/btn-resume.svg" width="160" alt="Résumé (PDF)" /></a>
+<a href="https://vijay-sundar-nagamalla.vercel.app/Vijay_Sundar_Nagamalla_Resume.pdf"><img src="assets/btn-resume.svg" width="160" alt="Resume (PDF)" /></a>
 <a href="https://vijay-sundar-nagamalla.vercel.app"><img src="assets/btn-portfolio.svg" width="160" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/vijaysundarn/"><img src="assets/btn-linkedin.svg" width="160" alt="LinkedIn" /></a>
 <a href="https://cal.com/vijay-sundar-nagumalla"><img src="assets/btn-call.svg" width="160" alt="Book a call" /></a>
